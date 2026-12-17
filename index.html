@@ -2,6 +2,10 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
+    <meta name="theme-color" content="#06080d">
+    <meta name="color-scheme" content="dark">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Team Formula SAE UCV</title>
     <meta name="google-site-verification" content="googleb5fc348867f3a93a.html">
@@ -17,14 +21,17 @@
     <link rel="apple-touch-icon" href="favicon.png">
     <link rel="icon" href="style/img/Team Formula Sae Ucv Venezuela/3. EL ISOTIPO/4. SAE UCV NEGATIVO (BLANCO)(PNG).PNG">
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/aa1282d35e.js" crossorigin="anonymous"></script>
-    <link href="style/Style.css" rel="stylesheet" type="text/css">
-    <script src="style/Script.js" defer></script>
+    <script src="https://kit.fontawesome.com/aa1282d35e.js" crossorigin="anonymous" defer></script>
+    <link href="style/Style.css?v=3" rel="stylesheet" type="text/css">
+    <script src="style/vendor/gsap.min.js" defer></script>
+    <script src="style/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="style/Script.js?v=3" defer></script>
 </head>
 <body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
 <header id="principal">
   <div class="titulo-pagina-inicio">
-    <a href="#principal"><img class="imagen-titulo" src="style/img/Team Formula Sae Ucv Venezuela/2. EL IMAGOTIPO/4. SAE UCV NEGATIVO (BLANCO)(PNG).PNG" alt="Imagotipo SAE UCV"></a>
+    <a href="#principal"><img width="1280" height="852" class="imagen-titulo" src="style/img/Team Formula Sae Ucv Venezuela/2. EL IMAGOTIPO/4. SAE UCV NEGATIVO (BLANCO)(PNG).PNG" alt="Imagotipo SAE UCV"></a>
     <button id="menu-toggle" class="menu-hamburguesa" aria-label="Abrir menú" aria-expanded="false" aria-controls="botones-titulo"><i class="fa-solid fa-bars"></i></button>
     <nav id="botones-titulo" aria-label="Principal">
       <a href="#historia" class="botones-de-inicio">Historia</a>
@@ -34,7 +41,7 @@
       <a href="#donaciones" class="botones-de-inicio boton-destacado">Donaciones</a>
     </nav>
   </div>
-  <img class="hero-iso" src="style/img/Team Formula Sae Ucv Venezuela/3. EL ISOTIPO/4. SAE UCV NEGATIVO (BLANCO)(PNG).PNG" alt="" aria-hidden="true">
+  <img width="1280" height="852" class="hero-iso" src="style/img/Team Formula Sae Ucv Venezuela/3. EL ISOTIPO/4. SAE UCV NEGATIVO (BLANCO)(PNG).PNG" alt="" aria-hidden="true">
   <div class="hero-texto">
     <h1>Somos el Team Fórmula SAE UCV <span>Venezuela</span></h1>
     <p>Estudiantes de la Universidad Central de Venezuela que diseñan, construyen y compiten con vehículos de carreras a nivel internacional.</p>
@@ -42,6 +49,7 @@
   </div>
 </header>
 
+<main id="contenido">
 <section id="donaciones" class="don">
   <div class="don-texto reveal"><h2>Impulsa la ingeniería venezolana</h2>
     <p>Diseñar y construir un vehículo de carreras requiere más que talento; requiere recursos. Ayúdanos a llevar la bandera de la UCV a la línea de meta internacional.</p>
@@ -69,11 +77,11 @@
 <section id="historia" class="historia">
   <h2 class="sec-titulo">Nuestra historia</h2>
   <article class="capitulo c-rojo">
-    <div class="cap-lado"><b>2003 -<br>2005</b><i>Pasado</i></div>
+    <div class="cap-lado"><b>2003<br>2005</b><i>Pasado</i></div>
     <div class="cap-cuerpo reveal"><h3>Nuestro Pasado</h3>
 <p>Nuestra historia comenzó en el año 2003 con la creación del grupo fórmula SAE UCV, pero nuestro verdadero impacto internacional arrancó en 2005. Ese año, marcamos un hito al llevar a la competencia de Michigan nuestro primer prototipo oficial: el F-05 «Milka Duno», bautizado así en honor a la reconocida piloto venezolana y madrina del equipo.</p>
 <p>¿Y qué logramos en ese histórico debut? Logramos romper las fronteras de la ingeniería nacional, compitiendo por primera vez contra las mejores universidades del mundo y sentando las bases de una escudería que, en años posteriores, llegaría a posicionarse en el codiciado Top 10 global frente a más de 130 competidores internacionales. Aquella participación en 2005 no fue solo una carrera; fue el motor que encendió nuestro legado.</p>
-<figure class="reveal"><img src="style/img/michigan 078.jpg" alt="Competencia en Michigan" loading="lazy"></figure></div>
+<figure class="reveal"><img width="2304" height="1712" src="style/img/michigan 078.jpg" alt="Competencia en Michigan" loading="lazy"></figure></div>
   </article>
   <article id="nuestro-presente" class="capitulo c-naranja">
     <div class="cap-lado"><b>Hoy</b><i>Presente</i></div>
@@ -86,7 +94,7 @@
     <div class="cap-cuerpo reveal"><h3>Nuestro Futuro</h3>
 <p>Estamos enfocados en culminar con éxito la fase de diseño y manufactura de nuestro monoplaza oficial, el F-27. Paralelamente, buscamos consolidar alianzas estratégicas con patrocinadores y realizar las pruebas dinámicas y de simulación necesarias para poner el coche a punto.</p>
 <p>No obstante, nuestra meta definitiva es llevar el monoplaza a competir internacionalmente en Michigan o Brasil, obteniendo los mejores resultados posibles y logrando una reactivación histórica sostenible que devuelva de forma permanente a la UCV a la élite de la ingeniería mundial. Queremos seguir siendo un lugar de aprendizaje práctico que motive a los futuros profesionales a especializarse y aplicar sus conocimientos dentro del país.</p>
-<figure class="reveal"><img src="style/img/Nuestro futuro2.png" alt="Diseño del monoplaza F-27" loading="lazy"></figure></div>
+<figure class="reveal"><img width="998" height="449" src="style/img/Nuestro futuro2.png" alt="Diseño del monoplaza F-27" loading="lazy"></figure></div>
   </article>
 
   <div class="marquee" aria-hidden="true"><div class="marquee-track"><div><i>Fórmula SAE UCV</i><i>◆</i><i>Venezuela</i><i>◆</i><i>Diseñamos</i><i>◆</i><i>Construimos</i><i>◆</i><i>Competimos</i><i>◆</i><i>Fórmula SAE UCV</i><i>◆</i><i>Venezuela</i><i>◆</i><i>Diseñamos</i><i>◆</i><i>Construimos</i><i>◆</i><i>Competimos</i><i>◆</i></div><div><i>Fórmula SAE UCV</i><i>◆</i><i>Venezuela</i><i>◆</i><i>Diseñamos</i><i>◆</i><i>Construimos</i><i>◆</i><i>Competimos</i><i>◆</i><i>Fórmula SAE UCV</i><i>◆</i><i>Venezuela</i><i>◆</i><i>Diseñamos</i><i>◆</i><i>Construimos</i><i>◆</i><i>Competimos</i><i>◆</i></div></div></div>
@@ -96,7 +104,7 @@
 
 
 <section id="diseno-anterior" class="ficha">
-  <div class="ficha-img reveal"><img src="style/img/diseno anterior2.png" alt="Vehículo anterior SAE UCV" loading="lazy"><div class="diseno-badge">Generación 2015</div></div>
+  <div class="ficha-img reveal"><img width="1935" height="1991" src="style/img/diseno anterior2.png" alt="Vehículo anterior SAE UCV" loading="lazy"><div class="diseno-badge">Generación 2015</div></div>
   <div class="ficha-texto reveal"><h2>Nuestro Diseño Histórico</h2>
 <p>Antes de mirar hacia nuestro nuevo monoplaza, rendimos tributo al vehículo que demostró de qué está hecha la ingeniería de la UCV: el legendario <strong>UCV-15</strong>.</p>
 <p>En la competencia de Formula SAE Michigan 2015, este monoplaza hizo historia al convertirse en el primer prototipo venezolano en superar todas las exigentes pruebas dinámicas de la SAE, incluyendo la implacable prueba de <em>Endurance</em> (Resistencia en pista). Su nivel de ingeniería fue tal, que fue galardonado internacionalmente.</p>
@@ -137,7 +145,7 @@
                             <li><i class="fa-solid fa-calendar-days"></i> Estar atento a los periodos de reclutamiento oficial</li>
                             <li><i class="fa-solid fa-clipboard-check"></i> Completar con éxito el proceso de selección.</li>
                         </ul>
-                        <a href="broma.html" class="btn-team">¡POSTÚLATE!</a>
+                        <a href="#" class="btn-team">¡POSTÚLATE!</a>
                     </div>
                 </div>
             </div>
@@ -153,33 +161,34 @@
         <div class="carrusel-wrapper reveal reveal-scale">
             <button class="btn-carrusel btn-izq" aria-label="Foto anterior" onclick="moverCarrusel(-1)"><i class="fa-solid fa-chevron-left"></i></button>
             <div class="carrusel-track" id="pista-galeria">
-                <div class="galeria-item"><img src="style/img/146.png" alt="Galería del equipo, foto 1" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
-                <div class="galeria-item"><img src="style/img/2014-12-30 17.38.45.jpg" alt="Galería del equipo, foto 2" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
-                <div class="galeria-item"><img src="style/img/2013-07-25 19.55.52.jpg" alt="Galería del equipo, foto 3" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
-                <div class="galeria-item"><img src="style/img/DSCN3198.JPG" alt="Galería del equipo, foto 4" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
-                <div class="galeria-item"><img src="style/img/Nuestro futuro2.png" alt="Galería del equipo, foto 5" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
-                <div class="galeria-item"><img src="style/img/IMG-20141119-WA0039.jpg" alt="Galería del equipo, foto 6" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
-                <div class="galeria-item"><img src="style/img/554817691_24683566754607182_4028889718862192963_n.jpg" alt="Galería del equipo, foto 7" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
-                <div class="galeria-item"><img src="style/img/michigan 078.jpg" alt="Galería del equipo, foto 8" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
-                <div class="galeria-item"><img src="style/img/DSC00080.JPG" alt="Galería del equipo, foto 9" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
-                <div class="galeria-item"><img src="style/img/DSC01806.JPG" alt="Galería del equipo, foto 10" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
-                <div class="galeria-item"><img src="style/img/DSC01816.JPG" alt="Galería del equipo, foto 11" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
+                <div class="galeria-item"><img width="686" height="446" src="style/img/146.png" alt="Galería del equipo, foto 1" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
+                <div class="galeria-item"><img width="960" height="635" src="style/img/2014-12-30 17.38.45.jpg" alt="Galería del equipo, foto 2" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
+                <div class="galeria-item"><img width="1936" height="1936" src="style/img/2013-07-25 19.55.52.jpg" alt="Galería del equipo, foto 3" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
+                <div class="galeria-item"><img width="2048" height="1536" src="style/img/DSCN3198.jpg" alt="Galería del equipo, foto 4" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
+                <div class="galeria-item"><img width="998" height="449" src="style/img/Nuestro futuro2.png" alt="Galería del equipo, foto 5" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
+                <div class="galeria-item"><img width="1280" height="715" src="style/img/IMG-20141119-WA0039.jpg" alt="Galería del equipo, foto 6" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
+                <div class="galeria-item"><img width="960" height="720" src="style/img/554817691_24683566754607182_4028889718862192963_n.jpg" alt="Galería del equipo, foto 7" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
+                <div class="galeria-item"><img width="2304" height="1712" src="style/img/michigan 078.jpg" alt="Galería del equipo, foto 8" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
+                <div class="galeria-item"><img width="2304" height="3072" src="style/img/DSC00080.jpg" alt="Galería del equipo, foto 9" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
+                <div class="galeria-item"><img width="640" height="480" src="style/img/DSC01806.jpg" alt="Galería del equipo, foto 10" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
+                <div class="galeria-item"><img width="2048" height="1536" src="style/img/DSC01816.jpg" alt="Galería del equipo, foto 11" loading="lazy" decoding="async"><div class="galeria-overlay"><i class="fa-solid fa-camera"></i></div></div>
             </div>
             <button class="btn-carrusel btn-der" aria-label="Foto siguiente" onclick="moverCarrusel(1)"><i class="fa-solid fa-chevron-right"></i></button>
         </div>
     </section>
 
-    <section id="Redes-sociales" class="redes-lineal-min">
+    </main>
+<section id="Redes-sociales" class="redes-lineal-min">
         <div class="redes-container-min reveal reveal-bottom">
             <div class="redes-header-min">
                 <h2>Nuestras <span>Redes Sociales</span></h2>
             </div>
             <div class="fila-iconos-rs">
-                <a href="https://www.instagram.com/fsaeucv?igsh=cmR1aGp1a2hzaWNx" class="item-rs" target="_blank"><i class="fa-brands fa-instagram"></i><p>Instagram <br><span>@fsae</span></p></a>
-                <a href="https://www.tiktok.com/@fsaeucv?_r=1&_t=ZS-96dGW60azjM" class="item-rs" target="_blank"><i class="fa-brands fa-tiktok"></i><p>TikTok <br><span>@fsae</span></p></a>
-                <a href="#" style="display: none;" class="item-rs" target="_blank"><i class="fa-brands fa-facebook"></i><p>Facebook <br><span>@fsae</span></p></a>
-                <a href="https://youtube.com/@teamsaeucv?si=a8wRaGYeTq47C5z7" class="item-rs" target="_blank"><i class="fa-brands fa-youtube"></i><p>Youtube <br><span>@fsae</span></p></a>
-                <a href="https://whatsapp.com/channel/0029Vb7am02ISTkSanR05b0y" class="item-rs" target="_blank"><i class="fa-brands fa-whatsapp"></i><p>WhatsApp <br><span>@fsae</span></p></a>
+                <a href="https://www.instagram.com/fsaeucv?igsh=cmR1aGp1a2hzaWNx" class="item-rs" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i><p>Instagram <br><span>@fsae</span></p></a>
+                <a href="https://www.tiktok.com/@fsaeucv?_r=1&_t=ZS-96dGW60azjM" class="item-rs" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tiktok"></i><p>TikTok <br><span>@fsae</span></p></a>
+                <a href="#" style="display: none;" class="item-rs" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i><p>Facebook <br><span>@fsae</span></p></a>
+                <a href="https://youtube.com/@teamsaeucv?si=a8wRaGYeTq47C5z7" class="item-rs" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i><p>Youtube <br><span>@fsae</span></p></a>
+                <a href="https://whatsapp.com/channel/0029Vb7am02ISTkSanR05b0y" class="item-rs" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i><p>WhatsApp <br><span>@fsae</span></p></a>
             </div>
         </div>
     </section>
